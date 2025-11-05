@@ -1,16 +1,27 @@
-# React + Vite
+<<<<<<< HEAD
+=======
+# Infohub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ByteXL InfoHub — a small single-page React + Vite app that demonstrates three utilities: real-time weather lookup, INR currency conversion, and motivational quote generation.
 
-Currently, two official plugins are available:
+Features
+- Weather lookup (uses an external API or an LLM proxy)
+- Currency conversion (INR to USD/EUR)
+- Motivational quote generator
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Getting started
+1. Install dependencies
+	- npm install
+2. Run the dev server
+	- npm run dev
 
-## React Compiler
+Notes
+- This project includes example integrations that expect API keys for external services (e.g., weather or LLM APIs). Configure keys in the code or via environment variables before using those features.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+License
+MIT
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+_This README was updated to resolve a merge conflict and provide a concise project overview._
+# Infohub
+>>>>>>> origin/main
